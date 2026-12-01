@@ -1,6 +1,6 @@
 # Custom scheduling
 
-A booking page with services and prices, the people who can take the work, and how many open slots each day has. The best day is whichever open day has the most slots. If a service needs a calendar, this sample only stores connected or not. It does not call Google.
+A booking page with services and prices, the people who can take the work, and how many open slots each day has. The best day is whichever open day has the most slots. If a service needs a calendar, this sample only stores connected or not. It does not call Google. Booking a slot checks that the time is still open and writes the booking in the same database transaction, so two customers cannot take it at once.
 
 Part of [Little Works](https://little-works.com).
 
