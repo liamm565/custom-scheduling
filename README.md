@@ -1,23 +1,11 @@
 # Custom scheduling
 
-A booking schedule with a public path. On it you set services and their prices, who can take the work, and how open each day is. The day with the most open slots is the best match for those services. A service can require a calendar link. The sample stores that as a flag.
+A booking page with services and prices, the people who can take the work, and how many open slots each day has. The best day is whichever open day has the most slots. If a service needs a calendar, this sample only stores connected or not. It does not call Google.
 
-Part of [Little Works](https://little-works.com). This repository is a small sample of that product. It is not the production service.
+Part of [Little Works](https://little-works.com).
 
-## Run the sample
+Node 22+. `npm run demo`.
 
-Node.js 22 or newer. From this directory:
+The run prints `/book/sample-shop`, Porch paint at 80, Rail check at 40, Alex and Jordan, Tuesday, then `calendar ready: true` and `calendar missing: false`.
 
-```
-npm run demo
-```
-
-No install. The demo uses a made-up shop path, two services, and three days.
-
-You should see the sample path, both prices, the team, Tuesday as the best day, and the calendar flag true only when it is connected.
-
-## Files
-
-- `src/schedule.ts` — services, team, and the day with the most open slots.
-- `src/calendarLink.ts` — whether a required calendar link is connected.
-- `src/demo.ts` — runs that pass.
+`src/schedule.ts` is the page and the day pick. `src/calendarLink.ts` is the flag. `src/demo.ts` prints it.
